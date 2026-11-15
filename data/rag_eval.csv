@@ -1,0 +1,9 @@
+contract,question,gold
+data/samples/rental_sample.txt,How much is the monthly rent?,"monthly rent of PKR 45,000"
+data/samples/rental_sample.txt,What happens if I pay rent late?,fine of PKR 500 per day
+data/samples/rental_sample.txt,Can I get my security deposit back if I leave early?,non-refundable
+data/samples/rental_sample.txt,Does the agreement renew automatically?,automatically renew
+data/samples/rental_sample.txt,Can the landlord raise the rent whenever he wants?,increase the rent
+data/samples/rental_sample.txt,Can I be evicted without warning?,evict the Tenant
+data/samples/rental_sample.txt,Who pays for damage to the house?,indemnify
+data/samples/rental_sample.txt,Am I allowed to tell other people the terms of this agreement?,disclose the terms

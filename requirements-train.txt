@@ -1,0 +1,8 @@
+# Extra packages for training/evaluation on Kaggle.
+# Kaggle already has torch, transformers, datasets and accelerate: do NOT reinstall those.
+sentence-transformers
+faiss-cpu
+rank_bm25
+rouge-score
+textstat
+sentencepiece

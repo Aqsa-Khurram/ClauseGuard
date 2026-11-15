@@ -1,0 +1,9 @@
+{
+  "test_loss": 2.9266412258148193,
+  "test_accuracy": 0.6666666666666666,
+  "test_macro_f1": 0.6137904870299237,
+  "test_runtime": 0.0566,
+  "test_samples_per_second": 1060.355,
+  "test_steps_per_second": 17.673,
+  "epoch": 4.0
+}

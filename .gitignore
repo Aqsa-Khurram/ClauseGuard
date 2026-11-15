@@ -1,0 +1,67 @@
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Secrets / config ----------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- ML models & large artifacts ----------
+trained_models.zip
+*.zip
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+*.faiss
+*.index
+
+# Hugging Face / torch caches
+.cache/
+huggingface/
+
+# ---------- Data ----------
+# Uncomment the next line if your data/ folder holds large or private files
+# data/
+
+# Uploaded / generated documents
+uploads/
+*.pdf
+!docs/*.pdf
+
+# ---------- Logs & temp ----------
+*.log
+tmp/
+temp/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
