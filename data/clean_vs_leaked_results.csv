@@ -1,0 +1,7 @@
+model,test part,n,accuracy,macro F1
+TF-IDF + LogReg,ALL test clauses,10000,0.875,0.818
+TF-IDF + LogReg,CLEAN (no copy in train),7115,0.834,0.765
+TF-IDF + LogReg,LEAKED (copy in train),2885,0.979,0.943
+DistilBERT,ALL test clauses,10000,0.861,0.767
+DistilBERT,CLEAN (no copy in train),7115,0.831,0.731
+DistilBERT,LEAKED (copy in train),2885,0.933,0.857

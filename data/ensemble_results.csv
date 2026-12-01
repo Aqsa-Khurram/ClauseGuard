@@ -1,0 +1,10 @@
+model,test part,n,accuracy,macro F1
+TF-IDF + LogReg,ALL,10000,0.875,0.818
+TF-IDF + LogReg,CLEAN (new wording),7115,0.834,0.765
+TF-IDF + LogReg,LEAKED (repeated),2885,0.979,0.943
+BERT,ALL,10000,0.861,0.767
+BERT,CLEAN (new wording),7115,0.831,0.731
+BERT,LEAKED (repeated),2885,0.933,0.857
+Ensemble (w=0.1),ALL,10000,0.879,0.818
+Ensemble (w=0.1),CLEAN (new wording),7115,0.839,0.767
+Ensemble (w=0.1),LEAKED (repeated),2885,0.978,0.939
